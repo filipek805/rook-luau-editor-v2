@@ -1,0 +1,120 @@
+window {
+    background: #17191f;
+    color: #d7dbe3;
+}
+
+headerbar {
+    background-image: none;
+    background-color: #20232b;
+    border: 0;
+    border-bottom: 1px solid #303541;
+    min-height: 48px;
+}
+
+headerbar button {
+    color: #cbd1dc;
+    border-radius: 6px;
+    border-color: transparent;
+    background-image: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+headerbar button:hover {
+    background-color: #303541;
+}
+
+notebook {
+    background: #17191f;
+}
+
+notebook header {
+    background: #20232b;
+    border-bottom: 1px solid #303541;
+}
+
+notebook tab {
+    background: #20232b;
+    color: #9da5b3;
+    padding: 5px 8px;
+    border: 0;
+}
+
+notebook tab:checked {
+    background: #17191f;
+    color: #e6eaf0;
+    border-top: 2px solid #78a9e8;
+}
+
+notebook tab button {
+    min-width: 20px;
+    min-height: 20px;
+    padding: 0;
+    color: #858e9d;
+}
+
+notebook tab button:hover {
+    color: #f0a3a3;
+    background: #343944;
+}
+
+.rook-search {
+    background: #222630;
+    border-bottom: 1px solid #343a46;
+}
+
+.rook-search entry {
+    background: #171a20;
+    color: #e0e5ed;
+    border-color: #3a414e;
+    border-radius: 5px;
+    min-height: 27px;
+}
+
+.rook-search button,
+.rook-status button {
+    background-image: none;
+    background-color: #303642;
+    color: #d9dee6;
+    border: 1px solid #404856;
+    border-radius: 5px;
+    box-shadow: none;
+}
+
+.rook-search button:hover {
+    background-color: #3b4554;
+}
+
+.rook-panel-title {
+    color: #9da8b8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.rook-output {
+    background: #111318;
+    color: #bbc4d0;
+    font-family: monospace;
+    font-size: 10pt;
+}
+
+.rook-status {
+    background: #20232b;
+    border-top: 1px solid #303541;
+    color: #aab3c1;
+    font-size: 10px;
+}
+
+.rook-muted {
+    color: #737d8c;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+scrollbar slider {
+    background: #47505e;
+    border-radius: 8px;
+    min-width: 8px;
+    min-height: 8px;
+}
